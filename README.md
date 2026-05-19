@@ -87,7 +87,7 @@ Note: Dataset files are not included in this repository. Training notebooks expe
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/HimalRana2610/ISGD.git
+   git clone https://github.com/Chirag113/ISGD.git
    cd ISGD
    ```
 
